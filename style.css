@@ -1,0 +1,247 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+
+body {
+     font-family: "Poppins", sans-serif;
+     background:  linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),url(./images/background.jpg) ;
+     background-position: center bottom;
+     background-repeat: no-repeat;
+     background-size: cover;
+    
+    color: #F5EBDD;
+}
+
+.container {
+    max-width: 1000px;
+    min-height: 100vh;
+    height: auto; 
+    margin: 0 auto;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    min-height: 100vh;
+    height: auto;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 15px 0;
+    border-bottom: 2px solid #65504483;
+}
+
+.navbar h1 {
+    color: #D6B995;
+    font-size: 25px;
+    letter-spacing: 1.5px;
+    font-weight: 800;
+}
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #D6B995;
+    padding: 0 20px;
+    font-size: 20px;
+    transition: 0.7s;
+    font-weight: 700;
+    
+}
+
+.navbar a:hover {
+    font-size: 22px;
+}
+
+.form form { 
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    
+}
+
+.container .items {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+} 
+
+.title {
+    width: 50%;
+    
+}
+
+.title h2 {
+    color: #D6B995;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.title h1 {
+    color: #F5EBDD;
+    margin-bottom: 5px;
+}
+
+.title p {
+    color: #a3a3a3;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+a {
+    text-decoration: none;
+    color: #241812;
+    font-size: 14px;
+    font-weight: 700;
+}
+.btn1 {
+    background: #D6B995;
+    padding: 5px 10px;
+    border-radius: 15px;
+    transition: 0.6s ease;
+}
+
+.btn1:hover {
+    background: #241812;
+    color: #D6B995;
+}
+
+
+.form input {
+    background: #493023;
+    border: none;
+    padding: 20px 25px;
+    color: #D6B995;
+    
+    border-radius: 15px;
+    width: 450px;
+}
+input::placeholder {
+    color: #D6B995;
+}
+
+input[type="submit"] {
+    background-color: #9B7255;
+    color: #F5EBDD;
+    border: none;
+    cursor: pointer;
+    transition: 0.7s;
+}
+
+input[type="submit"]:hover {
+    transform: scale(1.1);
+}
+
+
+@media (max-width:1030px) {
+    .container {
+        padding: 0 3rem;
+    }
+
+    .navbar h1 {
+        font-size: 22px;
+    }
+    .container .items {
+        display: flex;
+        flex-direction: column;
+        flex: 0;
+        justify-content: top;
+        margin-top: 4rem;
+        align-items: center;
+    }
+
+    .title h2 {
+        font-size: 30px;
+    }
+    .title h1 {
+        font-size: 35px;
+    }
+    .title p {
+        font-size: 20px;
+    }
+    a {
+        font-size: 18px;
+    }
+
+    .title {
+        margin-bottom: 7rem;
+    }
+   
+}
+
+@media (max-width:800px) {
+    .navbar {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+
+    }
+
+    .navbar h1 {
+        padding-bottom: 15px;
+    }
+    .title {
+        width: 100%;
+    }
+    .title h2 {
+        font-size: 18px;
+    }
+    .title h1 {
+        font-size: 22px;
+    }
+    .title p {
+        font-size: 15px;
+    }
+    .btn1 {
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width:530px) {
+     .container {
+        padding: 0 2rem;
+    }
+
+     .navbar h1 {
+        font-size: 16px;
+    }
+    .navbar a {
+    text-decoration: none;
+    color: #D6B995;
+    padding: 0 15px;
+    font-size: 14px;
+    transition: 0.7s;
+    font-weight: 700;
+    
+}
+
+.form input {
+    background: #493023;
+    margin-right: 50%;
+    border: none;
+    padding: 20px 25px;
+    color: #D6B995;
+    border-radius: 15px;
+    width: auto;
+    min-width: 250px;
+}
+   .title {
+        margin-bottom: 4rem;
+    }
+
+}
